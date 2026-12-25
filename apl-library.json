@@ -1,0 +1,20 @@
+{
+  "name": "langchain_agentcore_codeinterpreter",
+  "package": "langchain-agentcore-codeinterpreter",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_agentcore_codeinterpreter للغة APL",
+  "description": "مكتبة langchain_agentcore_codeinterpreter للغة APL. كلمات عربية للغة APL تلف حزمة langchain_agentcore_codeinterpreter.",
+  "entry": "langchain_agentcore_codeinterpreter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-agentcore-codeinterpreter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_agentcore_codeinterpreter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_agentcore_codeinterpreter"
+}
